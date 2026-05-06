@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+NN3old.py
+extract_mids.py
+extract_pdf_text.py
+# Large Datasets and Logs (DO NOT upload 100MB CSVs to GitHub)
+*.csv
+*.npz
+*.log
+*.txt
+*.pdf
+
+# Model Weights (Optional: comment this out if you want to push the trained .pth files to GitHub so others can run it immediately)
+# *.pth
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
