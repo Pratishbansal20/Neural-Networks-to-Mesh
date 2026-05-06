@@ -9,9 +9,13 @@ env/
 ENV/
 .env
 
+# Old and debug scripts to exclude
 NN3old.py
 extract_mids.py
 extract_pdf_text.py
+debug_indices.py
+debug_indices2.py
+test_nn2_model.py
 # Large Datasets and Logs (DO NOT upload 100MB CSVs to GitHub)
 *.csv
 *.npz
